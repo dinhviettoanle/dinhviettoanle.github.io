@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 185" width="100%" height="100%" style="background-color: #ffffff;">
+                            <style>
+                                @import url('https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;700&amp;display=swap');
+                                @import url('https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&amp;display=swap');
+                                text { font-family: 'Fira Sans', Helvetica, sans-serif; }
+                                .box-text { fill: #2c3e50; font-weight: 400; text-anchor: middle; }
+                                .vertical-text { writing-mode: vertical-rl; transform: rotate(180deg); }
+                                .question-mark { fill: #e74c3c; font-size: 26px; font-weight: bold; text-anchor: middle; }
+                            </style>
+
+                            <!-- ================= Note Event 1 ================= -->
+                            <!-- Pitch 60 -->
+                            <rect x="25" y="25" width="34" height="110" rx="6" ry="6" fill="#e26c6c" stroke="#2c3e50" stroke-width="1.2" />
+                            <g transform="translate(42, 80)">
+                                <text class="box-text vertical-text" font-size="14">Pitch 60</text>
+                            </g>
+
+                            <!-- Velocity 70 -->
+                            <rect x="61" y="25" width="34" height="110" rx="6" ry="6" fill="#b1dd82" stroke="#2c3e50" stroke-width="1.2" />
+                            <g transform="translate(78, 80)">
+                                <text class="box-text vertical-text" font-size="14">Velocity 70</text>
+                            </g>
+
+                            <!-- Duration 400 (Greenish/Yellowish shade matching image) -->
+                            <rect x="97" y="25" width="34" height="110" rx="6" ry="6" fill="#c3d86f" stroke="#2c3e50" stroke-width="1.2" />
+                            <g transform="translate(114, 80)">
+                                <text class="box-text vertical-text" font-size="13">Duration 400</text>
+                            </g>
+
+                            <!-- Time-Shift 400 (Blue) -->
+                            <rect x="133" y="25" width="34" height="110" rx="6" ry="6" fill="#71a8e2" stroke="#2c3e50" stroke-width="1.2" />
+                            <g transform="translate(150, 80)">
+                                <text class="box-text vertical-text" font-size="13">Time-Shift 400</text>
+                            </g>
+
+
+                            <!-- ================= Note Event 2 ================= -->
+                            <!-- Pitch 64 -->
+                            <rect x="190" y="25" width="34" height="110" rx="6" ry="6" fill="#e26c6c" stroke="#2c3e50" stroke-width="1.2" />
+                            <g transform="translate(207, 80)">
+                                <text class="box-text vertical-text" font-size="14">Pitch 64</text>
+                            </g>
+
+                            <!-- Velocity 70 -->
+                            <rect x="226" y="25" width="34" height="110" rx="6" ry="6" fill="#b1dd82" stroke="#2c3e50" stroke-width="1.2" />
+                            <g transform="translate(243, 80)">
+                                <text class="box-text vertical-text" font-size="14">Velocity 70</text>
+                            </g>
+
+                            <!-- Duration 400 -->
+                            <rect x="262" y="25" width="34" height="110" rx="6" ry="6" fill="#c3d86f" stroke="#2c3e50" stroke-width="1.2" />
+                            <g transform="translate(279, 80)">
+                                <text class="box-text vertical-text" font-size="13">Duration 400</text>
+                            </g>
+
+                            <!-- Time-Shift 400 -->
+                            <rect x="298" y="25" width="34" height="110" rx="6" ry="6" fill="#71a8e2" stroke="#2c3e50" stroke-width="1.2" />
+                            <g transform="translate(315, 80)">
+                                <text class="box-text vertical-text" font-size="13">Time-Shift 400</text>
+                            </g>
+
+
+                            <!-- ================= Note Event 3 ================= -->
+                            <!-- Pitch 67 -->
+                            <rect x="355" y="25" width="34" height="110" rx="6" ry="6" fill="#e26c6c" stroke="#2c3e50" stroke-width="1.2" />
+                            <g transform="translate(372, 80)">
+                                <text class="box-text vertical-text" font-size="14">Pitch 67</text>
+                            </g>
+
+                            <!-- Velocity 90 -->
+                            <rect x="391" y="25" width="34" height="110" rx="6" ry="6" fill="#b1dd82" stroke="#2c3e50" stroke-width="1.2" />
+                            <g transform="translate(408, 80)">
+                                <text class="box-text vertical-text" font-size="14">Velocity 90</text>
+                            </g>
+
+                            <!-- Duration 800 -->
+                            <rect x="427" y="25" width="34" height="110" rx="6" ry="6" fill="#c3d86f" stroke="#2c3e50" stroke-width="1.2" />
+                            <g transform="translate(444, 80)">
+                                <text class="box-text vertical-text" font-size="13">Duration 800</text>
+                            </g>
+
+                            <!-- Time-Shift 800 -->
+                            <rect x="463" y="25" width="34" height="110" rx="6" ry="6" fill="#71a8e2" stroke="#2c3e50" stroke-width="1.2" />
+                            <g transform="translate(480, 80)">
+                                <text class="box-text vertical-text" font-size="13">Time-Shift 800</text>
+                            </g>
+                            
+                            
+                                <!-- Question Mark 1 -->
+                                <text x="150" y="167" class="question-mark">?</text>
+
+                                <!-- Question Mark 2 -->
+                                <text x="315" y="167" class="question-mark">?</text>
+
+                                <!-- Question Mark 3 -->
+                                <text x="480" y="167" class="question-mark">?</text>
+                            
+                            </svg>

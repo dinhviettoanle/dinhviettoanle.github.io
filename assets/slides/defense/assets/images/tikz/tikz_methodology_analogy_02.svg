@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="100%" height="100%">
+                    <style>
+                    @import url('https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;700&amp;display=swap');
+                    @import url('https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&amp;display=swap');
+                    text { font-family: 'Fira Sans', Helvetica, sans-serif; fill: #111111; }
+                    .emoji { font-family: 'Noto Color Emoji', 'Fira Sans', sans-serif; }
+                    .title { font-weight: 700; font-size: 24px; text-anchor: middle; }
+                    .lbl { font-size: 15px; fill: #ffffff; }
+                    .caption { font-weight: 700; font-size: 18px; text-anchor: middle; fill: #843B42; }
+                    .ellipse-text { font-size: 20px; text-anchor: middle; }
+                    .arrow { fill: none; stroke: #222222; stroke-width: 1.5; marker-end: url(#arr); }
+                    </style>
+                    <defs>
+                    <marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 2 L 10 5 L 0 8 z" fill="#222222" />
+                    </marker>
+                    </defs>
+                    <text class="emoji" x="235" y="170" font-size="72" text-anchor="middle" opacity="0.05">⚡</text>
+                    <text class="emoji" x="780" y="170" font-size="72" text-anchor="middle" opacity="0.05">📈</text>
+                    <text class="emoji" x="480" y="170" font-size="60" text-anchor="middle">🧑</text>
+                    <text class="ellipse-text" x="460" y="382" opacity="0.05">Compare <tspan class="emoji">📈</tspan> in response to <tspan class="emoji">⚡</tspan></text>
+                </svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 8 628 372" width="100%" role="img">
+<style>text { font-family: 'Fira Sans', Helvetica, sans-serif; }</style>
+<g class="fragment" data-frag-id="s1-score">
+<image href="../scores/dumb_music/chunk0_hi.png" x="8" y="21" height="30" preserveAspectRatio="xMinYMin meet"/>
+<image href="../scores/dumb_music/chunk1_hi.png" x="160" y="21" height="30" preserveAspectRatio="xMinYMin meet"/>
+<image href="../scores/dumb_music/chunk2_hi.png" x="290" y="21" height="30" preserveAspectRatio="xMinYMin meet"/>
+<image href="../scores/dumb_music/chunk3_hi.png" x="420" y="21" height="30" preserveAspectRatio="xMinYMin meet"/>
+<image href="../scores/dumb_music/chunk4_hi.png" x="570" y="21" height="30" preserveAspectRatio="xMinYMin meet"/>
+<text x="95" y="48" font-size="16">&#8230;</text>
+<text x="245" y="48" font-size="16">&#8230;</text>
+<text x="375" y="48" font-size="16">&#8230;</text>
+<text x="520" y="48" font-size="16">&#8230;</text>
+</g>
+<g class="fragment" data-frag-id="s1-tokens">
+<rect x="20.33" y="85.03" width="30" height="97" rx="5" ry="5" fill="rgb(223,182,241)"/>
+<text x="35.33" y="136" transform="rotate(-90 35.33 133)" font-size="14" text-anchor="middle" fill="#222">Token 1</text>
+<rect x="50.33" y="85.03" width="30" height="97" rx="5" ry="5" fill="rgb(223,182,241)"/>
+<text x="65.33" y="136" transform="rotate(-90 65.33 133)" font-size="14" text-anchor="middle" fill="#222">Token 2</text>
+<rect x="140.33" y="85.03" width="30" height="97" rx="5" ry="5" fill="rgb(223,182,241)"/>
+<text x="155.33" y="136" transform="rotate(-90 155.33 133)" font-size="14" text-anchor="middle" fill="#222">Token i-1</text>
+<rect x="170.33" y="85.03" width="30" height="97" rx="5" ry="5" fill="rgb(159,105,183)"/>
+<text x="185.33" y="136" transform="rotate(-90 185.33 133)" font-size="14" text-anchor="middle" fill="#222">Token i</text>
+<rect x="200.33" y="85.03" width="30" height="97" rx="5" ry="5" fill="rgb(223,182,241)"/>
+<text x="215.33" y="136" transform="rotate(-90 215.33 133)" font-size="14" text-anchor="middle" fill="#222">Token i+1</text>
+<rect x="270.33" y="85.03" width="30" height="97" rx="5" ry="5" fill="rgb(223,182,241)"/>
+<text x="285.33" y="136" transform="rotate(-90 285.33 133)" font-size="14" text-anchor="middle" fill="#222">Token j-1</text>
+<rect x="300.33" y="85.03" width="30" height="97" rx="5" ry="5" fill="rgb(159,105,183)"/>
+<text x="315.33" y="136" transform="rotate(-90 315.33 133)" font-size="14" text-anchor="middle" fill="#222">Token j</text>
+<rect x="330.33" y="85.03" width="30" height="97" rx="5" ry="5" fill="rgb(223,182,241)"/>
+<text x="345.33" y="136" transform="rotate(-90 345.33 133)" font-size="14" text-anchor="middle" fill="#222">Token j+1</text>
+<rect x="400.33" y="85.03" width="30" height="97" rx="5" ry="5" fill="rgb(223,182,241)"/>
+<text x="415.33" y="136" transform="rotate(-90 415.33 133)" font-size="14" text-anchor="middle" fill="#222">Token j'-1</text>
+<rect x="430.33" y="85.03" width="30" height="97" rx="5" ry="5" fill="rgb(159,105,183)"/>
+<text x="445.33" y="136" transform="rotate(-90 445.33 133)" font-size="14" text-anchor="middle" fill="#222">Token j'</text>
+<rect x="460.33" y="85.03" width="30" height="97" rx="5" ry="5" fill="rgb(223,182,241)"/>
+<text x="475.33" y="136" transform="rotate(-90 475.33 133)" font-size="14" text-anchor="middle" fill="#222">Token j'+1</text>
+<rect x="545.33" y="85.03" width="30" height="97" rx="5" ry="5" fill="rgb(223,182,241)"/>
+<text x="560.33" y="136" transform="rotate(-90 560.33 133)" font-size="14" text-anchor="middle" fill="#222">Token n-1</text>
+<rect x="575.33" y="85.03" width="30" height="97" rx="5" ry="5" fill="rgb(223,182,241)"/>
+<text x="590.33" y="136" transform="rotate(-90 590.33 133)" font-size="14" text-anchor="middle" fill="#222">Token n</text>
+</g>
+<g class="fragment" data-frag-id="s1-labels">
+<text x="20" y="205" font-size="13">(Local key labels)</text>
+<text x="190" y="205" font-size="15" text-anchor="middle">&#8467;<tspan font-size="10" dy="3">i</tspan></text>
+<text x="315" y="205" font-size="15" text-anchor="middle">&#8467;<tspan font-size="10" dy="3">j</tspan></text>
+<text x="450" y="205" font-size="15" text-anchor="middle">&#8467;<tspan font-size="10" dy="3">j&#8242;</tspan></text>
+<text x="245" y="205" font-size="16">&#8230;</text>
+<text x="375" y="205" font-size="16">&#8230;</text>
+<text x="520" y="205" font-size="16">&#8230;</text>
+</g>
+<g class="fragment" data-frag-id="s1-maps">
+<image href="pgf_lrp_map0_final.png" x="150.0" y="226.8" width="80" height="66.4"/>
+<rect x="150.0" y="226.8" width="80" height="66.4" fill="white" fill-opacity="0.8"/>
+<text x="190" y="256" font-size="11" text-anchor="middle">LRP map of</text>
+<text x="190" y="270" font-size="11" text-anchor="middle">token <tspan font-style="italic">i</tspan></text>
+<image href="pgf_lrp_map64_final.png" x="275.0" y="226.8" width="80" height="66.4"/>
+<rect x="275.0" y="226.8" width="80" height="66.4" fill="white" fill-opacity="0.8"/>
+<text x="315" y="256" font-size="11" text-anchor="middle">LRP map of</text>
+<text x="315" y="270" font-size="11" text-anchor="middle">token <tspan font-style="italic">j</tspan></text>
+<image href="pgf_lrp_map511_final.png" x="410.0" y="226.8" width="80" height="66.4"/>
+<rect x="410.0" y="226.8" width="80" height="66.4" fill="white" fill-opacity="0.8"/>
+<text x="450" y="256" font-size="11" text-anchor="middle">LRP map of</text>
+<text x="450" y="270" font-size="11" text-anchor="middle">token <tspan font-style="italic">j&#8242;</tspan></text>
+<text x="95" y="264" font-size="16">&#8230;</text>
+<text x="245" y="264" font-size="16">&#8230;</text>
+<text x="375" y="264" font-size="16">&#8230;</text>
+<text x="520" y="264" font-size="16">&#8230;</text>
+</g>
+<g class="fragment" data-frag-id="s1-eq">
+<path d="M 190 295.2133676092545 C 220 295.2133676092545, 208 306, 238 306" fill="none" stroke="#ff4500" stroke-width="1.5"/>
+<ellipse cx="250" cy="306" rx="14" ry="11" fill="white" stroke="#333"/><text x="250" y="311" font-size="14" text-anchor="middle">&#8771;</text>
+<path d="M 315 295.2133676092545 C 345 295.2133676092545, 232 306, 262 306" fill="none" stroke="#ff4500" stroke-width="1.5"/>
+</g>
+<g class="fragment" data-frag-id="s1-neq">
+<path d="M 190 295 C 220 380, 340 375, 363 344" fill="none" stroke="#0000ff" stroke-width="1.5"/>
+<ellipse cx="375" cy="340" rx="16" ry="12" fill="white" stroke="#333"/><text x="375" y="345" font-size="14" text-anchor="middle">&#8771;</text>
+<line x1="365" y1="330" x2="385" y2="350" stroke="#333" stroke-width="1.5"/>
+<path d="M 450 295.2133676092545 C 480 295.2133676092545, 361 340, 391 340" fill="none" stroke="#0000ff" stroke-width="1.5"/>
+</g>
+</svg>

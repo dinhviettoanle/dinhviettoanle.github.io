@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 10 905 425" role="img" aria-label="Thesis outline with publications">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;700&amp;display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&amp;display=swap');
+        text { font-family: 'Fira Sans', Helvetica, sans-serif; }
+        .flag { font-family: 'Noto Color Emoji', sans-serif; }
+    </style>
+
+    <!-- dashed grouping boxes -->
+    <g fill="none" stroke="#aaaaaa" stroke-width="0.9" stroke-dasharray="0.84,2.51">
+        <rect x="173.23" y="96.99" width="534.77" height="117.79"/>
+        <rect x="173.23" y="230.02" width="534.77" height="120.11"/>
+    </g>
+
+    <!-- green highlight box around METEOR -->
+    <rect x="550" y="250" width="150" height="50" fill="#f1ffe6" stroke="#417505" stroke-width="1"/>
+
+    <!-- publication cards -->
+    <g font-size="10.5" fill="#333333">
+        <!-- ACM Computing Surveys -->
+        <rect x="555.75" y="16.5" width="200" height="52" fill="#d4d4d4" fill-opacity="0.5"/>
+        <text x="655.75" y="38" text-anchor="middle" opacity="0.3"><tspan text-decoration="underline">Publication</tspan>: ACM Computing Surveys</text>
+        <text x="655.75" y="52" text-anchor="middle" opacity="0.3">In collaboration with AMAAI <tspan class="flag">&#127480;&#127468;</tspan></text>
+        <!-- NLP4MusA -->
+        <rect x="-1.25" y="251" width="163" height="38" fill="#d4d4d4" fill-opacity="0.5"/>
+        <text x="80.25" y="274" text-anchor="middle" opacity="0.3"><tspan text-decoration="underline">Publication</tspan>: NLP4MusA 2024</text>
+        <!-- AI4Music -->
+        <rect x="106.75" y="374" width="237" height="38" fill="#d4d4d4" fill-opacity="0.5"/>
+        <text x="225.25" y="397" text-anchor="middle" opacity="0.3"><tspan text-decoration="underline">Publication</tspan>: AI4Music workshop @AAAI 2025</text>
+        <!-- IJCAI -->
+        <rect x="572.75" y="374.38" width="248" height="53" fill="#c8b3ff"/>
+        <text x="696.75" y="396" text-anchor="middle"><tspan text-decoration="underline">Publication</tspan>: IJCAI 2025 (AI &amp; Arts Special Track)</text>
+        <text x="696.75" y="410" text-anchor="middle">In collaboration with Music &amp; AI Lab <tspan class="flag">&#127481;&#127484;</tspan></text>
+    </g>
+
+    <!-- main timeline (blue) -->
+    <line x1="30.33" y1="191.05" x2="805" y2="191.05" stroke="#1b3c8f" stroke-width="4.5"/>
+    <polygon points="813,191.05 787.1,203.49 795.8,191.05 787.1,178.61" fill="#1b3c8f"/>
+
+    <!-- red contribution branches -->
+    <g stroke="#d0021b" stroke-width="4.5" fill="none" stroke-linejoin="round">
+        <line x1="203.75" y1="191.96" x2="203.75" y2="326.29"/>
+        <polyline points="203.75,191.96 246,230.79 246,272.5"/>
+        <polyline points="374.42,191.37 416.67,230.2 416.67,274.09"/>
+        <polyline points="526.42,191.96 568.67,230.79 568.67,274.69"/>
+    </g>
+
+    <!-- curved arrows to publication cards -->
+    <g fill="none" stroke-width="1.5">
+        <path d="M 481,112 C 470,95 500,62 545,60" stroke="#1b3c8f"  opacity="0.3"/>
+        <polygon points="10.72,-5.15 0,0 10.72,5.15 7.12,0" transform="translate(552,60) rotate(177.45)" fill="#1b3c8f" stroke="none"  opacity="0.3"/>
+        <path d="M 690,285 C 720,290 752,318 759.66,366.37" stroke="#d0021b"/>
+        <polygon points="760,369 753.63,358.96 759.16,361.93 763.85,357.75" fill="#d0021b" stroke="none"/>
+        <path d="M 206,337 C 212.62,340.75 201.25,354.52 188.09,367.89" stroke="#d0021b" opacity="0.3"/>
+        <polygon points="186,370 189.94,358.78 191.03,364.97 197.22,366.06" fill="#d0021b" stroke="none" opacity="0.3"/>
+        <path d="M 233,274.33 C 220.78,284.63 191.79,282.5 166.41,272.76" stroke="#d0021b" opacity="0.3"/>
+        <polygon points="163.67,271.67 175.54,270.98 170.26,274.37 171.63,280.51" fill="#d0021b" stroke="none" opacity="0.3"/>
+    </g>
+
+    <!-- node circles (white) -->
+    <g fill="#ffffff" stroke="#333333" stroke-width="1">
+        <circle cx="47.42" cy="191.37" r="6.75"/>
+        <circle cx="203.75" cy="191.96" r="6.75"/>
+        <circle cx="374.42" cy="191.37" r="6.75"/>
+        <circle cx="526.42" cy="191.96" r="6.75"/>
+        <circle cx="735.42" cy="191.96" r="6.75"/>
+        <circle cx="246" cy="272.5" r="6.75"/>
+        <circle cx="203.75" cy="326.29" r="6.75"/>
+        <circle cx="416.67" cy="274.09" r="6.75"/>
+        <circle cx="568.67" cy="274.69" r="6.75"/>
+    </g>
+
+    <!-- section labels (rotated) -->
+    <g font-size="14" fill="#333333">
+        <text x="54" y="172" transform="rotate(-30 54 172)" opacity="0.3">Music &amp; Language</text>
+        <text x="221" y="178" transform="rotate(-30 221 178)" opacity="0.3">Representations</text>
+        <text x="392" y="178" transform="rotate(-30 392 178)" opacity="0.3">Models</text>
+        <text x="544" y="178" transform="rotate(-30 544 178)" font-weight="bold" text-decoration="underline">Tasks</text>
+        <text x="740" y="170" transform="rotate(-30 740 170)" opacity="0.3">Conclusion &amp;<tspan x="745" dy="16">future directions</tspan></text>
+    </g>
+
+    <!-- contribution labels -->
+    <g font-size="12" fill="#333333">
+        <text x="264.75" y="269.6" opacity="0.3">Byte-Pair Encoding<tspan x="264.75" dy="14">and polyphony</tspan></text>
+        <text x="222.5" y="330.4" opacity="0.3">Interval-based tokenization</text>
+        <text x="435.42" y="264.2" opacity="0.3">Mechanistic<tspan x="435.42" dy="14">interpretability</tspan><tspan x="435.42" dy="14">of Transformers</tspan></text>
+        <text x="587.42" y="271.8">Multi-track music<tspan x="587.42" dy="14">generation</tspan></text>
+    </g>
+
+    <!-- box titles -->
+    <text x="700" y="118" font-size="14" font-weight="bold" fill="#1b3c8f" text-anchor="end" opacity="0.3">Overview of NLP methods for MIR</text>
+    <text x="700" y="337" font-size="14" font-weight="bold" fill="#d0021b" text-anchor="end">Technical contributions</text>
+</svg>

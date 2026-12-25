@@ -16,6 +16,7 @@ See <a href='/phd-defense/'>PhD defense</a>
 ### Paper reviews
 
 - Music Information Retrieval:
+  - ISMIR _(International Society for Music Information Retrieval)_ -- 2026
   - TISMIR _(Transactions of the International Society for Music Information Retrieval)_ -- 2026
   - JIM _(Journées d'informatique musicale)_ -- 2026
   - IEEE ICME _International Conference on Multimedia & Expo_ -- 2025

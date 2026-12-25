@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 8 628 415" width="100%" role="img">
+<style>text { font-family: 'Fira Sans', Helvetica, sans-serif; }</style>
+<g>
+<image href="../scores/dumb_music/chunk0_hi.png" x="8" y="21" height="30" preserveAspectRatio="xMinYMin meet"/>
+<image href="../scores/dumb_music/chunk1_hi.png" x="160" y="21" height="30" preserveAspectRatio="xMinYMin meet"/>
+<image href="../scores/dumb_music/chunk2_hi.png" x="290" y="21" height="30" preserveAspectRatio="xMinYMin meet"/>
+<image href="../scores/dumb_music/chunk3_hi.png" x="420" y="21" height="30" preserveAspectRatio="xMinYMin meet"/>
+<image href="../scores/dumb_music/chunk4_hi.png" x="570" y="21" height="30" preserveAspectRatio="xMinYMin meet"/>
+<text x="95" y="48" font-size="16">&#8230;</text>
+<text x="245" y="48" font-size="16">&#8230;</text>
+<text x="375" y="48" font-size="16">&#8230;</text>
+<text x="520" y="48" font-size="16">&#8230;</text>
+</g>
+<g class="fragment" data-frag-id="s2-maps">
+<image href="pgf_lrp_map0_final.png" x="150.0" y="96.8" width="80" height="66.4"/>
+<rect x="150.0" y="96.8" width="80" height="66.4" fill="white" fill-opacity="0.8"/>
+<text x="190" y="126" font-size="11" text-anchor="middle">LRP map of</text>
+<text x="190" y="140" font-size="11" text-anchor="middle">token <tspan font-style="italic">i</tspan></text>
+<image href="pgf_lrp_map64_final.png" x="275.0" y="96.8" width="80" height="66.4"/>
+<rect x="275.0" y="96.8" width="80" height="66.4" fill="white" fill-opacity="0.8"/>
+<text x="315" y="126" font-size="11" text-anchor="middle">LRP map of</text>
+<text x="315" y="140" font-size="11" text-anchor="middle">token <tspan font-style="italic">j</tspan></text>
+<image href="pgf_lrp_map511_final.png" x="410.0" y="96.8" width="80" height="66.4"/>
+<rect x="410.0" y="96.8" width="80" height="66.4" fill="white" fill-opacity="0.8"/>
+<text x="450" y="126" font-size="11" text-anchor="middle">LRP map of</text>
+<text x="450" y="140" font-size="11" text-anchor="middle">token <tspan font-style="italic">j&#8242;</tspan></text>
+<text x="95" y="134" font-size="16">&#8230;</text>
+<text x="245" y="134" font-size="16">&#8230;</text>
+<text x="375" y="134" font-size="16">&#8230;</text>
+<text x="520" y="134" font-size="16">&#8230;</text>
+</g>
+<g class="fragment" data-frag-id="s2-eq">
+<path d="M 190 165.2133676092545 C 220 165.2133676092545, 208 176, 238 176" fill="none" stroke="#ff4500" stroke-width="1.5"/>
+<ellipse cx="250" cy="176" rx="14" ry="11" fill="white" stroke="#333"/><text x="250" y="181" font-size="14" text-anchor="middle">&#8771;</text>
+<path d="M 315 165.2133676092545 C 345 165.2133676092545, 232 176, 262 176" fill="none" stroke="#ff4500" stroke-width="1.5"/>
+</g>
+<g class="fragment" data-frag-id="s2-neq">
+<path d="M 190 165 C 220 250, 340 245, 363 214" fill="none" stroke="#0000ff" stroke-width="1.5"/>
+<ellipse cx="375" cy="210" rx="16" ry="12" fill="white" stroke="#333"/><text x="375" y="215" font-size="14" text-anchor="middle">&#8771;</text>
+<line x1="365" y1="200" x2="385" y2="220" stroke="#333" stroke-width="1.5"/>
+<path d="M 450 165.2133676092545 C 480 165.2133676092545, 361 210, 391 210" fill="none" stroke="#0000ff" stroke-width="1.5"/>
+</g>
+<g class="fragment" data-frag-id="s2-matrix">
+<image href="lrp_dist_matrix_token_noalpha.png" x="230.0" y="241.2" width="160" height="137.6"/>
+</g>
+<g class="fragment" data-frag-id="s2-hleq">
+<path d="M 250 190 C 240 230, 260 270, 280 288" fill="none" stroke="#ff4500" stroke-width="1.5"/>
+<circle cx="282" cy="290" r="8" fill="white" stroke="#ff4500" stroke-width="2"/>
+<circle cx="282" cy="290" r="6.5" fill="#ff4500" fill-opacity="0.35"/>
+<line x1="250" y1="290" x2="274" y2="290" stroke="#ff4500" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="282" y1="296" x2="282" y2="360" stroke="#ff4500" stroke-width="1" stroke-dasharray="4 3"/>
+</g>
+<g class="fragment" data-frag-id="s2-hlneq">
+<path d="M 375 224 C 360 260, 310 300, 288 326" fill="none" stroke="#0000ff" stroke-width="1.5"/>
+<circle cx="282" cy="330" r="8" fill="white" stroke="#0000ff" stroke-width="2"/>
+<circle cx="282" cy="330" r="6.5" fill="#0000ff" fill-opacity="0.3"/>
+<line x1="250" y1="330" x2="274" y2="330" stroke="#0000ff" stroke-width="1" stroke-dasharray="4 3"/>
+</g>
+<g class="fragment" data-frag-id="s2-exp1">
+<path d="M 276 296 C 240 320, 200 325, 168 330" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="90" y="345" font-size="12" text-anchor="middle">"<tspan font-weight="bold">Similar</tspan> attention heads</text>
+<text x="90" y="360" font-size="12" text-anchor="middle">were used to label these</text>
+<text x="90" y="375" font-size="12" text-anchor="middle">two tokens."</text>
+</g>
+<g class="fragment" data-frag-id="s2-exp2">
+<path d="M 288 336 C 340 350, 420 350, 470 340" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="520" y="345" font-size="12" text-anchor="middle">"<tspan font-weight="bold">Different</tspan> attention heads</text>
+<text x="520" y="360" font-size="12" text-anchor="middle">were used to label these</text>
+<text x="520" y="375" font-size="12" text-anchor="middle">two tokens."</text>
+</g>
+</svg>

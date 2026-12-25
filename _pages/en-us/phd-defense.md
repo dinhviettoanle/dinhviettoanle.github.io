@@ -13,7 +13,7 @@ _styles: .post-description {font-size:1.6rem;}
 
 **Slides**
 &nbsp;<a href="../assets/pdf/dinhviettoan_le_defense_slides.pdf"><abbr class="badge rounded" style="background-color:#e66453">PDF</abbr></a>
-&nbsp;<a href=""><abbr class="badge rounded" style="background-color:#ebc934">Reveal.js (WIP)</abbr></a>
+&nbsp;<a href="../assets/slides/defense"><abbr class="badge rounded" style="background-color:#ebc934">Reveal.js</abbr></a>
 
 **Manuscript**
 &nbsp;<a href="../assets/pdf/dinhviettoan_le_thesis.pdf"><abbr class="badge rounded" style="background-color:#e66453">PDF</abbr></a>

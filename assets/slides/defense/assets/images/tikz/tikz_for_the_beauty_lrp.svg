@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -8 992 360" style="width: 100%; height: auto; display: block;" role="img" aria-label="For the beauty of the earth score with key-change regions">
+    <!-- Score original 2363x945 scaled to width 960 (k = 0.406). TikZ mapping: x=-7..7 over full width, y=0 at row ~191, unit=68.57px -->
+
+    <!-- Score -->
+    <image href="../scores/for_the_beauty/for_the_beauty_full.png" x="0" y="0" width="960" height="384"/>
+
+    <!-- Goldenrod box (top system): tikz (-7,0.3)-(7,2.8) -->
+    <rect x="-14" y="2" width="988" height="168" rx="14" ry="14" fill="#daa520" fill-opacity="0.3"/>
+
+    <!-- Goldenrod box (bottom-left, before key change): tikz (-7,-2.3)-(1.6,0); boundary at px ~593 -->
+    <rect x="-14" y="196" width="607" height="150" rx="14" ry="14" fill="#daa520" fill-opacity="0.3"/>
+
+    <!-- LimeGreen box (bottom-right, after key change): tikz (1.75,-2.3)-(7,0) -->
+    <rect x="601" y="196" width="375" height="150" rx="14" ry="14" fill="#32cd32" fill-opacity="0.3"/>
+
+    <!-- Score redrawn on top (darken blend keeps notation crisp over tints) -->
+    <image href="../scores/for_the_beauty/for_the_beauty_full.png" x="0" y="0" width="960" height="384" style="mix-blend-mode: darken;"/>
+</svg>

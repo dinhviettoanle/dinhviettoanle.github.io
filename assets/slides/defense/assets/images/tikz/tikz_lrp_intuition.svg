@@ -1,0 +1,185 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 240" width="100%" height="100%" style="background-color: #ffffff;">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;700&amp;display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&amp;display=swap');
+    text { font-family: 'Fira Sans', Helvetica, sans-serif; fill: #2c3e50; }
+    .label-text { font-weight: 500; font-size: 15px; text-anchor: middle; }
+    .vertical-text { writing-mode: vertical-rl; transform: rotate(180deg); }
+    .node-white { fill: #ffffff; stroke: #2c3e50; stroke-width: 2.2; }
+    .node-red-dark { fill: #c0392b; stroke: #962d22; stroke-width: 2.2; }
+    .node-red-mid { fill: #d9534f; stroke: #a93226; stroke-width: 2.2; }
+    .node-red-light { fill: #f5b7b1; stroke: #a93226; stroke-width: 2.2; }
+    .node-pink { fill: #fadbd8; stroke: #a93226; stroke-width: 2.2; }
+    .edge-dotted { fill: none; stroke: #7f8c8d; stroke-width: 2; stroke-dasharray: 4,5; }
+    .edge-red-thick { fill: none; stroke: #e74c3c; stroke-width: 5; stroke-linecap: round; }
+    .edge-red-mid { fill: none; stroke: #ec7063; stroke-width: 3; stroke-linecap: round; }
+    .edge-red-thin { fill: none; stroke: #f5b7b1; stroke-width: 1.5; stroke-linecap: round; }
+  </style>
+
+  <defs>
+    <marker id="arrow-inline-thick"
+            viewBox="0 0 10 10"
+            refX="5" refY="5"
+            markerWidth="6" markerHeight="6"
+            orient="auto">
+        <path d="M 2 2 L 8 5 L 2 8 Z" fill="#962d22"/>
+    </marker>
+
+    <marker id="arrow-inline-mid"
+            viewBox="0 0 10 10"
+            refX="5" refY="5"
+            markerWidth="5" markerHeight="5"
+            orient="auto">
+        <path d="M 2 2 L 8 5 L 2 8 Z" fill="#962d22"/>
+    </marker>
+
+    <marker id="arrow-inline-thin"
+            viewBox="0 0 10 10"
+            refX="5" refY="5"
+            markerWidth="4" markerHeight="4"
+            orient="auto">
+        <path d="M 2 2 L 8 5 L 2 8 Z" fill="#962d22"/>
+    </marker>
+    </defs>
+
+  <!-- LABELS -->
+  <g transform="translate(25, 110)">
+    <text class="label-text vertical-text">Inputs</text>
+  </g>
+
+  <g transform="translate(640, 110)">
+    <text class="label-text vertical-text">Output</text>
+  </g>
+
+  <!-- DOTTED CONNECTIONS -->
+
+  <line x1="70" y1="50" x2="150" y2="50" class="edge-dotted"/>
+  <line x1="70" y1="50" x2="150" y2="110" class="edge-dotted"/>
+  <line x1="70" y1="50" x2="150" y2="170" class="edge-dotted"/>
+
+  <line x1="70" y1="110" x2="150" y2="50" class="edge-dotted"/>
+  <line x1="70" y1="110" x2="150" y2="110" class="edge-dotted"/>
+  <line x1="70" y1="110" x2="150" y2="170" class="edge-dotted"/>
+
+  <line x1="70" y1="170" x2="150" y2="50" class="edge-dotted"/>
+  <line x1="70" y1="170" x2="150" y2="110" class="edge-dotted"/>
+  <line x1="70" y1="170" x2="150" y2="170" class="edge-dotted"/>
+
+  <line x1="150" y1="50" x2="230" y2="50" class="edge-dotted"/>
+  <line x1="150" y1="50" x2="230" y2="110" class="edge-dotted"/>
+  <line x1="150" y1="50" x2="230" y2="170" class="edge-dotted"/>
+
+  <line x1="150" y1="110" x2="230" y2="50" class="edge-dotted"/>
+  <line x1="150" y1="110" x2="230" y2="110" class="edge-dotted"/>
+  <line x1="150" y1="110" x2="230" y2="170" class="edge-dotted"/>
+
+  <line x1="150" y1="170" x2="230" y2="50" class="edge-dotted"/>
+  <line x1="150" y1="170" x2="230" y2="110" class="edge-dotted"/>
+  <line x1="150" y1="170" x2="230" y2="170" class="edge-dotted"/>
+
+  <!-- RED BACKPROPAGATION CONNECTIONS -->
+
+  <!-- L3 -> L4 -->
+  <path d="M 310 50 L 270 50 L 230 50"
+        class="edge-red-thin" marker-mid="url(#arrow-inline-thin)"/>
+  <path d="M 310 50 L 270 80 L 230 110"
+        class="edge-red-thin"/>
+  <path d="M 310 50 L 270 110 L 230 170"
+        class="edge-red-thin"/>
+
+  <path d="M 310 110 L 270 80 L 230 50"
+        class="edge-red-thin"/>
+  <path d="M 310 110 L 270 110 L 230 110"
+        class="edge-red-thin" marker-mid="url(#arrow-inline-thin)"/>
+  <path d="M 310 110 L 270 140 L 230 170"
+        class="edge-red-thin"/>
+
+  <path d="M 310 170 L 270 140 L 230 110"
+        class="edge-red-thin"/>
+  <path d="M 310 170 L 270 110 L 230 50"
+        class="edge-red-thin"/>
+  <path d="M 310 170 L 270 170 L 230 170"
+        class="edge-red-thin" marker-mid="url(#arrow-inline-thin)"/>
+
+  <!-- L4 -> L5 -->
+  <path d="M 390 50 L 350 50 L 310 50"
+        class="edge-red-mid" marker-mid="url(#arrow-inline-mid)"/>
+  <path d="M 390 50 L 350 80 L 310 110"
+        class="edge-red-thin"/>
+  <path d="M 390 50 L 350 110 L 310 170"
+        class="edge-red-thin"/>
+
+  <path d="M 390 110 L 350 80 L 310 50"
+        class="edge-red-thin"/>
+  <path d="M 390 110 L 350 110 L 310 110"
+        class="edge-red-mid" marker-mid="url(#arrow-inline-mid)"/>
+  <path d="M 390 110 L 350 140 L 310 170"
+        class="edge-red-thin"/>
+
+  <path d="M 390 170 L 350 140 L 310 110"
+        class="edge-red-thin"/>
+  <path d="M 390 170 L 350 110 L 310 50"
+        class="edge-red-thin"/>
+  <path d="M 390 170 L 350 170 L 310 170"
+        class="edge-red-mid" marker-mid="url(#arrow-inline-mid)"/>
+
+  <!-- L5 -> L6 -->
+  <path d="M 470 50 L 430 50 L 390 50"
+        class="edge-red-thick" marker-mid="url(#arrow-inline-thick)"/>
+  <path d="M 470 50 L 430 80 L 390 110"
+        class="edge-red-mid"/>
+  <path d="M 470 50 L 430 110 L 390 170"
+        class="edge-red-thin"/>
+
+  <path d="M 470 110 L 430 80 L 390 50"
+        class="edge-red-mid"/>
+  <path d="M 470 110 L 430 110 L 390 110"
+        class="edge-red-mid" marker-mid="url(#arrow-inline-mid)"/>
+  <path d="M 470 110 L 430 140 L 390 170"
+        class="edge-red-mid"/>
+
+  <path d="M 470 170 L 430 140 L 390 110"
+        class="edge-red-mid"/>
+  <path d="M 470 170 L 430 110 L 390 50"
+        class="edge-red-thin"/>
+  <path d="M 470 170 L 430 170 L 390 170"
+        class="edge-red-mid" marker-mid="url(#arrow-inline-mid)"/>
+
+  <!-- L6 -> OUTPUT -->
+  <path d="M 590 110 L 530 80 L 470 50"
+        class="edge-red-thick" marker-mid="url(#arrow-inline-thick)"/>
+  <path d="M 590 110 L 530 110 L 470 110"
+        class="edge-red-mid" marker-mid="url(#arrow-inline-mid)"/>
+  <path d="M 590 110 L 530 140 L 470 170"
+        class="edge-red-mid" marker-mid="url(#arrow-inline-mid)"/>
+
+  <!-- NETWORK NODES -->
+
+  <circle cx="70" cy="50" r="18" class="node-white"/>
+  <circle cx="70" cy="110" r="18" class="node-white"/>
+  <circle cx="70" cy="170" r="18" class="node-white"/>
+
+  <circle cx="150" cy="50" r="18" class="node-white"/>
+  <circle cx="150" cy="110" r="18" class="node-white"/>
+  <circle cx="150" cy="170" r="18" class="node-white"/>
+
+  <circle cx="230" cy="50" r="18" class="node-white"/>
+  <circle cx="230" cy="110" r="18" class="node-white"/>
+  <circle cx="230" cy="170" r="18" class="node-white"/>
+
+  <circle cx="310" cy="50" r="18" class="node-red-mid"/>
+  <circle cx="310" cy="110" r="18" class="node-red-mid"/>
+  <circle cx="310" cy="170" r="18" class="node-pink"/>
+
+  <circle cx="390" cy="50" r="18" class="node-red-dark"/>
+  <circle cx="390" cy="110" r="18" class="node-red-light"/>
+  <circle cx="390" cy="170" r="18" class="node-pink"/>
+
+  <circle cx="470" cy="50" r="18" class="node-red-dark"/>
+  <circle cx="470" cy="110" r="18" class="node-red-light"/>
+  <circle cx="470" cy="170" r="18" class="node-red-light"/>
+
+  <circle cx="590" cy="110" r="18" class="node-red-dark"/>
+
+</svg>

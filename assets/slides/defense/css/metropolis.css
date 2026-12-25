@@ -1,0 +1,772 @@
+/* ==========================================================================
+   Metropolis Beamer Theme for Reveal.js
+   Based on the metropolis beamer theme by Matthias Vogelgesang
+   ========================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Yanone+Kaffeesatz:wght@200..700&family=Source+Code+Pro:wght@300;400;500;600&display=swap");
+
+/* ==========================================================================
+   Color Palette (Metropolis)
+   ========================================================================== */
+:root {
+  --metro-primary: #23373b;
+  --metro-secondary: #eb811b;
+  --metro-body-fg: #33474b;
+  --metro-alert: #9c162a;
+  --metro-example: #14b03d;
+  --metro-bg: #ffffff;
+  --metro-title-bg: #23373b;
+  --metro-selection-bg: #26351c;
+  --metro-link: #eb811b;
+  --metro-footer-fg: #604c38;
+  --metro-contribution: #843b42;
+}
+
+/* ==========================================================================
+   Base / Global
+   ========================================================================== */
+.reveal {
+  font-family: "Fira Sans", Helvetica, sans-serif;
+  font-weight: 300;
+  font-size: 30px;
+  color: var(--metro-body-fg);
+  background-color: var(--metro-bg);
+  text-align: left;
+}
+
+.reveal .slides {
+  text-align: left;
+}
+
+/* Native reveal.js scaling strategy: the deck is laid out on a fixed
+   1600x900 canvas (see Reveal.initialize in index.html) and reveal.js scales
+   it with a single CSS transform to fit any window. This guarantees identical
+   rendering across browsers/OSes/DPRs — no per-browser layout drift.
+   On non-16:9 windows the leftover space becomes letterbox bars, painted white
+   so they blend seamlessly with the slide background. */
+.reveal-viewport {
+  background-color: var(--metro-bg);
+}
+
+/* Pin every slide's content to the top of the 1600x900 canvas so the title is
+   always at the top (short slides are top-aligned instead of vertically centered).
+   `!important` overrides reveal.js's inline `top` centering AND its inline
+   `display: block`, which otherwise defeats the flex column layout and lets
+   content flow all the way down into the footer. */
+section {
+  top: 0 !important;
+  height: 100% !important;
+  display: flex !important;
+  flex-direction: column;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  text-align: left;
+  /* Extra bottom padding reserves a clear band above the absolutely-positioned
+       footer so dense slides never overlap it. */
+  padding: 1em 1em 2.4em 1em;
+}
+
+/* Standout / thanks slides stay vertically centered */
+.reveal .slides > section.standout {
+  justify-content: center;
+  overflow-y: hidden;
+}
+
+img {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ==========================================================================
+   Typography
+   ========================================================================== */
+.reveal h1,
+.reveal h2 {
+  font-family: "Yanone Kaffeesatz", sans-serif;
+  font-weight: 500;
+  color: var(--metro-primary);
+  text-transform: none;
+  letter-spacing: normal;
+  text-shadow: none;
+  margin-bottom: 0.3em;
+}
+
+.reveal h1 {
+  font-size: 2.5em;
+}
+
+.reveal h2 {
+  font-size: 2em;
+}
+
+.reveal h3,
+.reveal h4,
+.reveal h5,
+.reveal h6 {
+  font-family: "Source Sans 3", sans-serif;
+  font-weight: 400;
+  color: var(--metro-primary);
+  text-transform: none;
+  letter-spacing: normal;
+  text-shadow: none;
+  margin-top: 0.2em;
+  margin-bottom: 0.15em;
+}
+
+.reveal h3 {
+  font-size: 1.4em;
+}
+
+.reveal h4 {
+  font-size: 1.2em;
+}
+
+.reveal h5 {
+  font-size: 1.1em;
+}
+
+.reveal h6 {
+  font-size: 1em;
+}
+
+.reveal p {
+  line-height: 1.3;
+  margin-bottom: 0.35em;
+}
+
+.reveal strong {
+  font-weight: 500;
+}
+
+.reveal em {
+  font-style: italic;
+}
+
+.reveal a {
+  color: var(--metro-link);
+  text-decoration: none;
+}
+
+.reveal a:hover {
+  color: var(--metro-link);
+  text-decoration: underline;
+}
+
+.reveal code {
+  font-family: "Source Code Pro", monospace;
+  font-weight: 400;
+  font-size: 0.85em;
+  color: var(--metro-body-fg);
+  background: rgba(0, 0, 0, 0.05);
+  padding: 0.1em 0.3em;
+  border-radius: 3px;
+}
+
+.reveal pre {
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 6px;
+  box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.1);
+  margin: 0.3em 0;
+}
+
+.reveal pre code {
+  background: none;
+  padding: 0.5em;
+  font-size: 0.6em;
+  color: var(--metro-body-fg);
+}
+
+.reveal blockquote {
+  margin-left: 1em;
+  border-left: 3px solid var(--metro-secondary);
+  padding-left: 1em;
+  font-style: italic;
+  color: #604c38;
+}
+
+.reveal blockquote p {
+  padding: 5px;
+  line-height: 1.2;
+}
+
+.reveal .footnote {
+  font-size: 0.7em;
+}
+
+/* ==========================================================================
+   Lists
+   ========================================================================== */
+.reveal ul,
+.reveal ol {
+  display: block;
+}
+
+.reveal ul li,
+.reveal ol li {
+  display: block;
+  position: relative;
+  margin: 0.25em 0;
+  line-height: 1.3;
+}
+
+.reveal ul li {
+  margin-left: 1em;
+}
+
+.reveal ul li::before {
+  content: "\2022";
+  color: var(--metro-secondary);
+  display: inline-block;
+  width: 1em;
+  margin-left: -1em;
+}
+
+.reveal ol li {
+  margin-left: 1em;
+}
+
+.reveal ul ul,
+.reveal ol ul,
+.reveal ul ol,
+.reveal ol ol {
+  margin-top: 0.2em;
+  margin-bottom: 0.2em;
+}
+
+/* ==========================================================================
+   Tables
+   ========================================================================== */
+.reveal table {
+  margin-bottom: 0.8em;
+  border-collapse: collapse;
+  border-top: 2px solid #505453;
+  border-bottom: 2px solid #505453;
+  font-size: 0.9em;
+}
+
+.reveal table th,
+.reveal table td {
+  border: none;
+  padding: 0.2em 0.5em;
+  font-size: 0.9em;
+}
+
+.reveal table thead th {
+  font-weight: 500;
+  border-bottom: 1px solid #808483;
+}
+
+.reveal table tr:last-child td {
+  border-bottom: 1px solid #808483;
+}
+
+/* ==========================================================================
+   Images
+   ========================================================================== */
+.reveal img {
+  display: block;
+  margin: auto;
+  padding: 8px;
+  max-height: 468px;
+  border: none;
+  box-shadow: none;
+  background: none;
+}
+
+/* ==========================================================================
+   Title Slide (Metropolis style: light background, left-aligned, logos right)
+   ========================================================================== */
+.reveal .slides .title-slide {
+  background-color: var(--metro-bg);
+  color: var(--metro-body-fg);
+  text-align: left;
+}
+
+.reveal .slides .title-slide h1 {
+  color: var(--metro-primary);
+  font-size: 2.8em;
+  line-height: 1.1;
+  margin-bottom: 0.2em;
+}
+
+.reveal .slides .title-slide .subtitle {
+  font-size: 1.3em;
+  color: var(--metro-body-fg);
+  margin-top: 0.3em;
+}
+
+.reveal .slides .title-slide .subtitle .accent {
+  color: var(--metro-secondary);
+}
+
+/* Orange horizontal rule under the subtitle */
+.reveal .slides .title-slide .title-rule {
+  height: 3px;
+  background: var(--metro-secondary);
+  margin: 0.7em 0 0.9em 0;
+}
+
+.reveal .slides .title-slide .author {
+  font-size: 1.2em;
+  font-weight: 500;
+  color: var(--metro-primary);
+  margin-bottom: 0.1em;
+}
+
+.reveal .slides .title-slide .date {
+  font-size: 1em;
+  color: var(--metro-body-fg);
+  margin-top: 1.2em;
+}
+
+.reveal .slides .title-slide a {
+  color: var(--metro-secondary);
+}
+
+/* Title slide fills the whole frame, stacked top-to-bottom like the beamer slide */
+.reveal .slides section.title-slide {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Full-width title + subtitle block at the top */
+.reveal .slides .title-slide .title-top {
+  width: 100%;
+}
+
+/* Orange rule spans the full slide width */
+.reveal .slides .title-slide .title-rule {
+  width: 100%;
+}
+
+/* Row below the rule: author/date on the left, jury table floated to the right */
+.reveal .slides .title-slide .title-body {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2em;
+  flex: 1;
+  min-height: 0;
+}
+
+.reveal .slides .title-slide .title-main {
+  flex-shrink: 0;
+  max-width: 45%;
+}
+
+/* Jury table sits on the right, top-aligned with the author block */
+.reveal .slides .title-slide .jury-table {
+  margin-left: auto;
+  border-top: none;
+  border-bottom: none;
+}
+
+.reveal .slides .title-slide .jury-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Logos centered along the bottom edge */
+.reveal .slides .title-slide .title-logos {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 3em;
+  padding-top: 0.5em;
+}
+
+.reveal .slides .title-slide .title-logos img {
+  margin: 0;
+  padding: 0;
+  max-height: 70px;
+  width: auto;
+}
+
+/* Keep the sound-check player left-aligned with the title text */
+.reveal .slides .title-slide .audio-player {
+  text-align: left;
+  margin-top: 1.2em;
+}
+
+.reveal .slides .title-slide .audio-player audio {
+  width: 400px;
+  max-width: 100%;
+}
+
+/* ==========================================================================
+   Frame Title Bar (Metropolis: colored bar at top of content slides)
+   ========================================================================== */
+.reveal .slides section:not(:first-of-type) h2 {
+  background-color: var(--metro-primary);
+  color: #ffffff;
+  padding: 0.4em 0.8em;
+  margin: -1em -1em 0.6em -1em;
+  font-size: 1.6em;
+  line-height: 1.2;
+  border-radius: 0;
+  letter-spacing: 0.02em;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Progress Bar (Metropolis: orange, at bottom)
+   ========================================================================== */
+.reveal .progress {
+  background-color: transparent;
+  color: var(--metro-secondary);
+  height: 3px;
+}
+
+.reveal .progress span {
+  background: var(--metro-secondary);
+  transition: width 200ms ease;
+}
+
+/* ==========================================================================
+   Slide Number
+   ========================================================================== */
+.reveal .slide-number {
+  color: var(--metro-footer-fg);
+  font-size: 0.6em;
+  font-weight: 300;
+  background-color: transparent;
+}
+
+/* ==========================================================================
+   Footer (Metropolis: author -- title, bottom-left of each content slide)
+   ========================================================================== */
+.reveal .footer {
+  position: absolute;
+  bottom: 0.5em;
+  left: 1em;
+  right: 1em;
+  font-size: 0.55em;
+  color: var(--metro-footer-fg);
+  font-weight: 300;
+}
+
+/* Inject a footer on every content slide (not title / standout / section dividers) */
+.reveal .slides section:not(.standout):not(.no-footer):not(.title-slide)::after {
+  content: "Dinh-Viet-Toan LE \2014 Modeling Symbolic Music with Natural Language Processing Approaches";
+  position: absolute;
+  bottom: 0.35em;
+  left: 1em;
+  right: 1em;
+  font-size: 0.5em;
+  color: var(--metro-footer-fg);
+  font-weight: 300;
+  font-family: "Fira Sans", Helvetica, sans-serif;
+}
+
+/* ==========================================================================
+   Selection
+   ========================================================================== */
+.reveal ::selection {
+  color: #fff;
+  background: var(--metro-selection-bg);
+  text-shadow: none;
+}
+
+/* ==========================================================================
+   Audio Player
+   ========================================================================== */
+.audio-player {
+  margin: 15px 0;
+  text-align: center;
+}
+
+.audio-player audio {
+  width: 100%;
+  max-width: 500px;
+  height: 40px;
+}
+
+.audio-player p {
+  font-size: 0.7em;
+  color: var(--metro-footer-fg);
+  margin-top: 5px;
+}
+
+/* ==========================================================================
+   Placeholder (for TikZ images)
+   ========================================================================== */
+.placeholder {
+  border: 2px dashed #aaa;
+  padding: 30px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.03);
+  margin: 15px 0;
+  color: #888;
+  font-size: 0.8em;
+  border-radius: 4px;
+}
+
+/* ==========================================================================
+   Two Column Layout
+   ========================================================================== */
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+/* ==========================================================================
+   Fragments (Metropolis: fade in)
+   ========================================================================== */
+.reveal .slides section .fragment {
+  opacity: 0;
+  transition: opacity 300ms ease;
+}
+
+.reveal .slides section .fragment.visible {
+  opacity: 1;
+}
+
+.reveal .slides section .fragment.grow {
+  transform: scale(1);
+}
+
+/* ==========================================================================
+   Standout / Thanks Slide
+   ========================================================================== */
+.reveal .slides section.standout {
+  background-color: var(--metro-title-bg);
+  color: #ffffff;
+  text-align: center;
+}
+
+.reveal .slides section.standout h1,
+.reveal .slides section.standout h2 {
+  color: #ffffff;
+  font-size: 3em;
+}
+
+.reveal .slides section.standout p {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* ==========================================================================
+   Callout / Block styles (Metropolis blocks)
+   ========================================================================== */
+.callout {
+  box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  margin: 1em 0;
+  padding: 0.8em 1em;
+  background: #fff;
+}
+
+.callout .callout-title {
+  font-weight: 500;
+  color: var(--metro-primary);
+  margin-bottom: 0.3em;
+}
+
+.callout.alert {
+  border-left: 4px solid var(--metro-contribution);
+}
+
+.callout.example {
+  border-left: 4px solid var(--metro-example);
+}
+
+.callout.note {
+  border-left: 4px solid #aaa;
+}
+
+/* ==========================================================================
+   Blocks (Metropolis: colored title bar + white body)
+   whiteblock / redblock / okblock / notokblock
+   Structure: <div class="whiteblock"><h3>Title</h3> ...body... </div>
+   ========================================================================== */
+.whiteblock,
+.redblock,
+.okblock,
+.notokblock {
+  background: #fff;
+  border-radius: 6px;
+  margin: 0.8em 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.whiteblock {
+  border: 1px solid var(--metro-primary);
+}
+.redblock {
+  border: 1px solid var(--metro-contribution);
+}
+.okblock {
+  border: 1px solid var(--metro-example);
+}
+.notokblock {
+  border: 1px solid #7d5ba6;
+}
+
+/* Title bar (first heading inside the block) */
+.whiteblock > h3:first-child,
+.whiteblock > h4:first-child,
+.redblock > h3:first-child,
+.redblock > h4:first-child,
+.okblock > h3:first-child,
+.okblock > h4:first-child,
+.notokblock > h3:first-child,
+.notokblock > h4:first-child {
+  color: #fff;
+  margin: 0;
+  padding: 0.35em 0.8em;
+  font-size: 1em;
+  font-weight: 500;
+  border-radius: 0;
+  letter-spacing: 0.01em;
+}
+
+.whiteblock > h3:first-child,
+.whiteblock > h4:first-child {
+  background: var(--metro-primary);
+}
+.redblock > h3:first-child,
+.redblock > h4:first-child {
+  background: var(--metro-contribution);
+}
+.okblock > h3:first-child,
+.okblock > h4:first-child {
+  background: var(--metro-example);
+}
+.notokblock > h3:first-child,
+.notokblock > h4:first-child {
+  background: #7d5ba6;
+}
+
+/* Body content: inset from the edges */
+.whiteblock > *:not(:first-child):not(img),
+.redblock > *:not(:first-child):not(img),
+.okblock > *:not(:first-child):not(img),
+.notokblock > *:not(:first-child):not(img) {
+  margin-left: 0.8em;
+  margin-right: 0.8em;
+}
+
+/* Small gap below the title bar */
+.whiteblock > h3 + *,
+.whiteblock > h4 + *,
+.redblock > h3 + *,
+.redblock > h4 + *,
+.okblock > h3 + *,
+.okblock > h4 + *,
+.notokblock > h3 + *,
+.notokblock > h4 + * {
+  margin-top: 0.5em;
+}
+
+/* Bottom padding for the last body element */
+.whiteblock > :last-child:not(:first-child),
+.redblock > :last-child:not(:first-child),
+.okblock > :last-child:not(:first-child),
+.notokblock > :last-child:not(:first-child) {
+  margin-bottom: 0.8em;
+}
+
+/* Vertical red "tab" boxes (beamer titleredblock): narrow column with rotated label */
+.vtab {
+  background: var(--metro-contribution);
+  color: #fff;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.vtab span {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 0.9em;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   Section divider slides
+   ========================================================================== */
+.reveal .slides section.section-divider {
+  background-color: var(--metro-title-bg);
+  color: #ffffff;
+  text-align: left;
+  padding: 2em 2em;
+}
+
+.reveal .slides section.section-divider h1,
+.reveal .slides section.section-divider h2 {
+  color: #ffffff;
+  font-size: 2.5em;
+}
+
+/* ==========================================================================
+   Misc
+   ========================================================================== */
+.reveal .controls {
+  color: var(--metro-secondary);
+}
+
+.reveal .pause-overlay {
+  background: rgba(35, 55, 59, 0.9);
+}
+
+/* Override reveal.js default centering for content */
+.reveal .slides > section {
+  vertical-align: top;
+}
+
+/* Ensure the title slide doesn't get the frame title bar treatment */
+.reveal .slides .title-slide h2 {
+  background: none;
+  color: #ffffff;
+  padding: 0;
+  margin: 0;
+  font-size: 2em;
+}
+
+/* Contribution slides: maroon title bar (mirrors beamer contribution-color #843B42) */
+.reveal .slides section.contribution:not(:first-of-type) h2 {
+  background-color: var(--metro-contribution);
+}
+
+/* Section title page (mirrors beamer \section page): centered title + orange rule */
+.reveal .slides section.section-title {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.reveal .slides section.section-title h2 {
+  background: none;
+  color: var(--metro-primary);
+  padding: 0;
+  margin: 0 auto 0.4em auto;
+  font-size: 2.5em;
+  display: inline-block;
+  border-bottom: 3px solid var(--metro-secondary);
+  padding-bottom: 0.15em;
+}
+
+/* Vertical-stack wrappers must not be padded: their child slides already are */
+.reveal .slides > section.stack {
+  padding: 0;
+}
+
+/* Title bar bleeds by exactly the slide padding (30px), not by the h2's own 1em (48px) */
+.reveal .slides section:not(:first-of-type) h2 {
+  margin: -30px -30px 0.6em -30px;
+}
+
+/* Pin the canvas to the top; --deck-top is set from index.html.
+   !important beats the inline position that reveal.js rewrites on each layout. */
+.reveal .slides {
+  top: var(--deck-top, 50%) !important;
+  bottom: auto !important;
+}
