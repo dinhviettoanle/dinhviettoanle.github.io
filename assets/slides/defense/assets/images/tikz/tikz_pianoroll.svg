@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 185" role="img" aria-label="Piano roll as a sequence of time slices">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400&amp;display=swap');
+        text { font-family: 'Fira Sans', Helvetica, sans-serif; }
+    </style>
+    <!-- background -->
+    <rect x="58.5" y="20.33" width="250.5" height="131.07" fill="#181818"/>
+    <!-- dashed vertical time grid -->
+    <g stroke="#ffffff" stroke-opacity="0.55" stroke-width="0.75" stroke-dasharray="3,1.5">
+        <line x1="75.22" y1="20.48" x2="75.22" y2="151.4"/>
+        <line x1="90.77" y1="20.48" x2="90.77" y2="151.4"/>
+        <line x1="106.33" y1="20.48" x2="106.33" y2="151.4"/>
+        <line x1="121.88" y1="20.48" x2="121.88" y2="151.4"/>
+        <line x1="137.44" y1="20.48" x2="137.44" y2="151.4"/>
+        <line x1="152.99" y1="20.48" x2="152.99" y2="151.4"/>
+        <line x1="168.55" y1="20.48" x2="168.55" y2="151.4"/>
+        <line x1="184.1" y1="20.48" x2="184.1" y2="151.4"/>
+        <line x1="199.65" y1="20.48" x2="199.65" y2="151.4"/>
+        <line x1="215.21" y1="20.48" x2="215.21" y2="151.4"/>
+        <line x1="230.76" y1="20.48" x2="230.76" y2="151.4"/>
+        <line x1="246.32" y1="20.48" x2="246.32" y2="151.4"/>
+        <line x1="261.87" y1="20.48" x2="261.87" y2="151.4"/>
+        <line x1="277.43" y1="20.48" x2="277.43" y2="151.4"/>
+        <line x1="292.98" y1="20.48" x2="292.98" y2="151.4"/>
+    </g>
+    <!-- note blocks -->
+    <g fill="#3fc636">
+        <rect x="59.07" y="49.75" width="31.24" height="8.71"/>
+        <rect x="90.31" y="32.41" width="15.62" height="8.7"/>
+        <rect x="105.86" y="22.72" width="15.62" height="8.71"/>
+        <rect x="121.29" y="49.75" width="62.28" height="8.71"/>
+        <rect x="183.76" y="62.44" width="62.29" height="8.71"/>
+        <rect x="245.98" y="31.99" width="62.28" height="8.71"/>
+        <rect x="59.41" y="86.89" width="62.28" height="8.71"/>
+        <rect x="121.88" y="103.96" width="31.24" height="8.7"/>
+        <rect x="152.99" y="118.72" width="31.24" height="8.71"/>
+        <rect x="184.1" y="128.13" width="62.28" height="8.7"/>
+        <rect x="246.32" y="128.13" width="62.28" height="8.7"/>
+    </g>
+    <!-- Pitch axis (vertical, arrow up) -->
+    <line x1="49.6" y1="150.43" x2="49.6" y2="26.86" stroke="#000000" stroke-width="1.5"/>
+    <polygon points="49.6,22.86 42.63,26.86 56.57,26.86" fill="#000000"/>
+    <!-- Time axis (horizontal, arrow right) -->
+    <line x1="59.67" y1="159.83" x2="302.98" y2="159.83" stroke="#000000" stroke-width="1.5"/>
+    <polygon points="306.98,159.83 302.98,152.86 302.98,166.8" fill="#000000"/>
+    <!-- labels -->
+    <text x="167.77" y="178" font-family="'Fira Sans', Helvetica, sans-serif" font-size="11" fill="#000000">Time</text>
+    <text x="30.6" y="102.4" font-family="'Fira Sans', Helvetica, sans-serif" font-size="11" fill="#000000" transform="rotate(-90 30.6 102.4)">Pitch</text>
+</svg>

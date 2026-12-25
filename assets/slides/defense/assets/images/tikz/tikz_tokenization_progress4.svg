@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 295" width="100%" height="100%" style="background-color: #ffffff;">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;700&amp;display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&amp;display=swap');
+    text { font-family: 'Fira Sans', Helvetica, sans-serif; }
+    .box-text { fill: #2c3e50; font-weight: 400; text-anchor: middle; }
+    .vertical-text { writing-mode: vertical-rl; transform: rotate(180deg); }
+    .continuation { stroke: #2c3e50; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 4,8; }
+  </style>
+
+  <!-- ================= LIGNE 1 ================= -->
+  <!-- TimeSig. 2/4 -->
+  <rect x="25" y="25" width="34" height="110" rx="6" ry="6" fill="#e67e22" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(42, 80)"><text class="box-text vertical-text" font-size="11">TimeSig. 2/4</text></g>
+
+  <!-- Tempo. 100 -->
+  <rect x="61" y="25" width="34" height="110" rx="6" ry="6" fill="#f5b7b1" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(78, 80)"><text class="box-text vertical-text" font-size="12">Tempo. 100</text></g>
+
+  <!-- Bar -->
+  <rect x="109" y="25" width="34" height="110" rx="6" ry="6" fill="#8d6e35" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(126, 80)"><text class="box-text vertical-text" font-size="15">Bar</text></g>
+
+  <!-- Position 0 -->
+  <rect x="145" y="25" width="34" height="110" rx="6" ry="6" fill="#9b63b6" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(162, 80)"><text class="box-text vertical-text" font-size="13">Position 0</text></g>
+
+  <!-- Track Lead -->
+  <rect x="181" y="25" width="34" height="110" rx="6" ry="6" fill="#f4d03f" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(198, 80)"><text class="box-text vertical-text" font-size="12">Track Lead</text></g>
+
+  <!-- Pitch 60 -->
+  <rect x="217" y="25" width="34" height="110" rx="6" ry="6" fill="#e26c6c" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(234, 80)"><text class="box-text vertical-text" font-size="14">Pitch 60</text></g>
+
+  <!-- Velocity 64 -->
+  <rect x="253" y="25" width="34" height="110" rx="6" ry="6" fill="#b1dd82" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(270, 80)"><text class="box-text vertical-text" font-size="13">Velocity 64</text></g>
+
+  <!-- Duration 4 -->
+  <rect x="289" y="25" width="34" height="110" rx="6" ry="6" fill="#71a8e2" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(306, 80)"><text class="box-text vertical-text" font-size="13">Duration 4</text></g>
+
+  <!-- Track Synth -->
+  <rect x="337" y="25" width="34" height="110" rx="6" ry="6" fill="#f4d03f" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(354, 80)"><text class="box-text vertical-text" font-size="12">Track Synth</text></g>
+
+  <!-- Pitch 45 -->
+  <rect x="373" y="25" width="34" height="110" rx="6" ry="6" fill="#e26c6c" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(390, 80)"><text class="box-text vertical-text" font-size="14">Pitch 45</text></g>
+
+  <!-- Velocity 64 -->
+  <rect x="409" y="25" width="34" height="110" rx="6" ry="6" fill="#b1dd82" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(426, 80)"><text class="box-text vertical-text" font-size="13">Velocity 64</text></g>
+
+  <!-- Duration 4 -->
+  <rect x="445" y="25" width="34" height="110" rx="6" ry="6" fill="#71a8e2" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(462, 80)"><text class="box-text vertical-text" font-size="13">Duration 4</text></g>
+
+  <!-- Pitch 57 -->
+  <rect x="481" y="25" width="34" height="110" rx="6" ry="6" fill="#e26c6c" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(498, 80)"><text class="box-text vertical-text" font-size="14">Pitch 57</text></g>
+
+  <!-- Velocity 64 -->
+  <rect x="517" y="25" width="34" height="110" rx="6" ry="6" fill="#b1dd82" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(534, 80)"><text class="box-text vertical-text" font-size="13">Velocity 64</text></g>
+
+  <!-- Duration 4 -->
+  <rect x="553" y="25" width="34" height="110" rx="6" ry="6" fill="#71a8e2" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(570, 80)"><text class="box-text vertical-text" font-size="13">Duration 4</text></g>
+
+  <!-- Position 4 -->
+  <rect x="601" y="25" width="34" height="110" rx="6" ry="6" fill="#9b63b6" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(618, 80)"><text class="box-text vertical-text" font-size="13">Position 4</text></g>
+
+  <!-- Track Lead -->
+  <rect x="637" y="25" width="34" height="110" rx="6" ry="6" fill="#f4d03f" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(654, 80)"><text class="box-text vertical-text" font-size="12">Track Lead</text></g>
+
+  <!-- Pitch 64 -->
+  <rect x="673" y="25" width="34" height="110" rx="6" ry="6" fill="#e26c6c" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(690, 80)"><text class="box-text vertical-text" font-size="14">Pitch 64</text></g>
+
+  <!-- Velocity 64 -->
+  <rect x="709" y="25" width="34" height="110" rx="6" ry="6" fill="#b1dd82" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(726, 80)"><text class="box-text vertical-text" font-size="13">Velocity 64</text></g>
+
+  <!-- Duration 4 -->
+  <rect x="745" y="25" width="34" height="110" rx="6" ry="6" fill="#71a8e2" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(762, 80)"><text class="box-text vertical-text" font-size="13">Duration 4</text></g>
+
+  <!-- Continuation dots on right -->
+  <line x1="795" y1="80" x2="825" y2="80" class="continuation" />
+
+
+  <!-- ================= LIGNE 2 ================= -->
+  <!-- Continuation dots on left -->
+  <line x1="25" y1="210" x2="55" y2="210" class="continuation" />
+
+  <!-- Bar -->
+  <rect x="109" y="155" width="34" height="110" rx="6" ry="6" fill="#8d6e35" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(126, 210)"><text class="box-text vertical-text" font-size="15">Bar</text></g>
+
+  <!-- Position 0 -->
+  <rect x="145" y="155" width="34" height="110" rx="6" ry="6" fill="#9b63b6" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(162, 210)"><text class="box-text vertical-text" font-size="13">Position 0</text></g>
+
+  <!-- Track Lead -->
+  <rect x="181" y="155" width="34" height="110" rx="6" ry="6" fill="#f4d03f" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(198, 210)"><text class="box-text vertical-text" font-size="12">Track Lead</text></g>
+
+  <!-- Pitch 67 -->
+  <rect x="217" y="155" width="34" height="110" rx="6" ry="6" fill="#e26c6c" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(234, 210)"><text class="box-text vertical-text" font-size="14">Pitch 67</text></g>
+
+  <!-- Velocity 90 -->
+  <rect x="253" y="155" width="34" height="110" rx="6" ry="6" fill="#b1dd82" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(270, 210)"><text class="box-text vertical-text" font-size="13">Velocity 90</text></g>
+
+  <!-- Duration 8 -->
+  <rect x="289" y="155" width="34" height="110" rx="6" ry="6" fill="#71a8e2" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(306, 210)"><text class="box-text vertical-text" font-size="13">Duration 8</text></g>
+
+  <!-- Track Synth -->
+  <rect x="337" y="155" width="34" height="110" rx="6" ry="6" fill="#f4d03f" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(354, 210)"><text class="box-text vertical-text" font-size="12">Track Synth</text></g>
+
+  <!-- Pitch 48 -->
+  <rect x="373" y="155" width="34" height="110" rx="6" ry="6" fill="#e26c6c" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(390, 210)"><text class="box-text vertical-text" font-size="14">Pitch 48</text></g>
+
+  <!-- Velocity 90 -->
+  <rect x="409" y="155" width="34" height="110" rx="6" ry="6" fill="#b1dd82" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(426, 210)"><text class="box-text vertical-text" font-size="13">Velocity 90</text></g>
+
+  <!-- Duration 8 -->
+  <rect x="445" y="155" width="34" height="110" rx="6" ry="6" fill="#71a8e2" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(462, 210)"><text class="box-text vertical-text" font-size="13">Duration 8</text></g>
+
+</svg>

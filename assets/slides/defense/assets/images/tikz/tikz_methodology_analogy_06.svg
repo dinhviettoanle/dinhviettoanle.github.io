@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="100%" height="100%">
+                    <style>
+                    @import url('https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;700&amp;display=swap');
+                    @import url('https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&amp;display=swap');
+                    text { font-family: 'Fira Sans', Helvetica, sans-serif; fill: #111111; }
+                    .emoji { font-family: 'Noto Color Emoji', 'Fira Sans', sans-serif; }
+                    .title { font-weight: 700; font-size: 24px; text-anchor: middle; }
+                    .lbl { font-size: 15px; fill: #ffffff; }
+                    .caption { font-weight: 700; font-size: 18px; text-anchor: middle; fill: #843B42; }
+                    .ellipse-text { font-size: 20px; text-anchor: middle; }
+                    .arrow { fill: none; stroke: #222222; stroke-width: 1.5; marker-end: url(#arr); }
+                    </style>
+                    <defs>
+                    <marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 2 L 10 5 L 0 8 z" fill="#222222" />
+                    </marker>
+                    </defs>
+                    <rect x="50" y="40" width="360" height="220" rx="10" ry="10" fill="#2E8B57" fill-opacity="0.15" />
+                    <rect x="550" y="40" width="360" height="220" rx="10" ry="10" fill="#D2B48C" fill-opacity="0.15" />
+                    <ellipse cx="460" cy="375" rx="190" ry="55" fill="#808080" fill-opacity="0.25" />
+                    <path d="M 230 260 C 230 330, 340 330, 370 345" class="arrow" />
+                    <path d="M 730 260 C 730 330, 580 330, 550 345" class="arrow" />
+                    <text class="emoji" x="235" y="170" font-size="72" text-anchor="middle">⚡</text>
+                    <text class="emoji" x="730" y="170" font-size="72" text-anchor="middle">📈</text>
+                    <image href="tikz_transformer_architecture.svg" x="420" y="90" width="120" />
+                    <text class="ellipse-text" x="460" y="382">Compare <tspan class="emoji">📈</tspan> in response to <tspan class="emoji">⚡</tspan></text>
+                </svg>

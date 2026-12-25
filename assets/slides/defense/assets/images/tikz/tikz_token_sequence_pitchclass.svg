@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 310" width="100%" height="100%" style="background-color: #ffffff; font-family: -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif;">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;700&amp;display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&amp;display=swap');
+    text { font-family: 'Fira Sans', Helvetica, sans-serif; }
+    .section-title { fill: #2c3e50; text-anchor: middle; font-weight: 400; }
+    .box-text { fill: #2c3e50; font-weight: 400; text-anchor: middle; }
+    .vertical-text { writing-mode: vertical-rl; transform: rotate(180deg); }
+    .bracket-line { stroke: #2c3e50; stroke-width: 1.5; fill: none; }
+  </style>
+
+  <!-- Title Labels above groups -->
+  <text x="170" y="38" class="section-title" font-size="20">Instrument</text>
+  <text x="170" y="60" class="section-title" font-size="20">selection</text>
+
+  <text x="330" y="60" class="section-title" font-size="20">Pitch range</text>
+
+  <text x="490" y="60" class="section-title" font-size="20">Pitch diversity</text>
+
+  <text x="715" y="60" class="section-title" font-size="20">Musical content</text>
+
+  <!-- Single Bar Box (Left) -->
+  <rect x="48" y="80" width="34" height="142" rx="6" ry="6" fill="#8d6e35" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(65, 151)">
+    <text class="box-text vertical-text" font-size="16">Bar</text>
+  </g>
+
+  <!-- Group 1: Instrument selection (Green Outline) -->
+  <rect x="88" y="73" width="153" height="156" fill="none" stroke="#3d6b0d" stroke-width="1.5" />
+  
+  <rect x="93" y="80" width="34" height="142" rx="6" ry="6" fill="#3d6b0d" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(110, 151)">
+    <text class="box-text vertical-text" font-size="15">Start DescTrack</text>
+  </g>
+
+  <rect x="129" y="80" width="34" height="142" rx="6" ry="6" fill="#b1dd82" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(146, 151)">
+    <text class="box-text vertical-text" font-size="15">DescTrack Violin</text>
+  </g>
+
+  <rect x="165" y="80" width="34" height="142" rx="6" ry="6" fill="#b1dd82" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(182, 151)">
+    <text class="box-text vertical-text" font-size="15">DescTrack Flute</text>
+  </g>
+
+  <rect x="201" y="80" width="34" height="142" rx="6" ry="6" fill="#3d6b0d" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(218, 151)">
+    <text class="box-text vertical-text" font-size="15">End DescTrack</text>
+  </g>
+
+  <!-- Group 2: Pitch range (Red Outline) -->
+  <rect x="245" y="73" width="156" height="156" fill="none" stroke="#d91a2a" stroke-width="1.5" />
+
+  <rect x="248" y="80" width="36" height="142" rx="6" ry="6" fill="#d91a2a" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(266, 151)">
+    <text class="box-text vertical-text" font-size="15">Start DescPitchAvg</text>
+  </g>
+
+  <rect x="286" y="80" width="36" height="142" rx="6" ry="6" fill="#ffa1a8" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(304, 151)">
+    <text class="box-text vertical-text" font-size="12">DescPitchAvg Violin-60</text>
+  </g>
+
+  <rect x="324" y="80" width="36" height="142" rx="6" ry="6" fill="#ffa1a8" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(342, 151)">
+    <text class="box-text vertical-text" font-size="12">DescPitchAvg Flute-80</text>
+  </g>
+
+  <rect x="362" y="80" width="36" height="142" rx="6" ry="6" fill="#d91a2a" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(380, 151)">
+    <text class="box-text vertical-text" font-size="15">End DescPitchAvg</text>
+  </g>
+
+  <!-- Group 3: Pitch diversity (Yellow/Orange Outline) -->
+  <rect x="404" y="73" width="158" height="156" fill="none" stroke="#cb8300" stroke-width="1.5" />
+
+  <rect x="408" y="80" width="36" height="142" rx="6" ry="6" fill="#cb8300" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(426, 151)">
+    <text class="box-text vertical-text" font-size="15">Start DescDiversity</text>
+  </g>
+
+  <rect x="446" y="80" width="36" height="142" rx="6" ry="6" fill="#fbd18b" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(464, 151)">
+    <text class="box-text vertical-text" font-size="13  ">DescDiversity Violin-7</text>
+  </g>
+
+  <rect x="484" y="80" width="36" height="142" rx="6" ry="6" fill="#fbd18b" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(502, 151)">
+    <text class="box-text vertical-text" font-size="13">DescDiversity Flute-2</text>
+  </g>
+
+  <rect x="522" y="80" width="36" height="142" rx="6" ry="6" fill="#cb8300" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(540, 151)">
+    <text class="box-text vertical-text" font-size="15">End DescDiversity</text>
+  </g>
+
+  <!-- Group 4: Musical content (Purple Outline) -->
+  <rect x="565" y="73" width="370" height="156" fill="none" stroke="#bc2ad9" stroke-width="1.5" />
+
+  <rect x="568" y="80" width="38" height="142" rx="6" ry="6" fill="#9b63b6" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(587, 151)">
+    <text class="box-text vertical-text" font-size="15">SubBeat 0</text>
+  </g>
+
+  <rect x="608" y="80" width="28" height="142" rx="6" ry="6" fill="#b1dd82" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(622, 151)">
+    <text class="box-text vertical-text" font-size="15">Track Violin</text>
+  </g>
+
+  <rect x="638" y="80" width="28" height="142" rx="6" ry="6" fill="#e26c6c" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(652, 151)">
+    <text class="box-text vertical-text" font-size="15">PitchClass C</text>
+  </g>
+
+  <rect x="668" y="80" width="28" height="142" rx="6" ry="6" fill="#69d8be" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(682, 151)">
+    <text class="box-text vertical-text" font-size="15">Octave 4</text>
+  </g>
+
+  <rect x="698" y="80" width="28" height="142" rx="6" ry="6" fill="#e8da6a" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(712, 151)">
+    <text class="box-text vertical-text" font-size="15">Velocity 100</text>
+  </g>
+
+  <rect x="728" y="80" width="28" height="142" rx="6" ry="6" fill="#71a8e2" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(742, 151)">
+    <text class="box-text vertical-text" font-size="15">Duration 4</text>
+  </g>
+
+  <rect x="758" y="80" width="28" height="142" rx="6" ry="6" fill="#b1dd82" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(772, 151)">
+    <text class="box-text vertical-text" font-size="15">Track Flute</text>
+  </g>
+
+  <rect x="788" y="80" width="28" height="142" rx="6" ry="6" fill="#e26c6c" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(802, 151)">
+    <text class="box-text vertical-text" font-size="15">PitchClass E</text>
+  </g>
+
+  <rect x="818" y="80" width="28" height="142" rx="6" ry="6" fill="#69d8be" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(832, 151)">
+    <text class="box-text vertical-text" font-size="15">Octave 5</text>
+  </g>
+
+  <rect x="848" y="80" width="28" height="142" rx="6" ry="6" fill="#e8da6a" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(862, 151)">
+    <text class="box-text vertical-text" font-size="15">Velocity 100</text>
+  </g>
+
+  <rect x="878" y="80" width="28" height="142" rx="6" ry="6" fill="#71a8e2" stroke="#2c3e50" stroke-width="1.2" />
+  <g transform="translate(892, 151)">
+    <text class="box-text vertical-text" font-size="15">Duration 4</text>
+  </g>
+
+  <!-- Ellipsis (...) at the end -->
+  <text x="922" y="156" class="box-text" font-size="18">...</text>
+
+  <!-- Bottom Bracket for "Bar header" -->
+  <path d="M 44,242 L 44,250 L 235,250" class="bracket-line" />
+  <path d="M 395,250 L 558,250 L 558,242" class="bracket-line" />
+  <text x="320" y="265" class="section-title" font-size="22">Bar header</text>
+
+</svg>

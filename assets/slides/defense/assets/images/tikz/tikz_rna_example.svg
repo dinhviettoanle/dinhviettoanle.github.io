@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="39 96 882 320" style="width: 100%; height: auto; max-height: 100%; display: block; margin: 0 auto;" role="img" aria-label="Roman Numeral Analysis of Mozart K.545">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400&amp;display=swap');
+        text { font-family: 'Fira Sans', Helvetica, sans-serif; font-weight: 700; }
+        .rna-brk { fill: none; stroke: #4a7c10; stroke-width: 2.5; }
+        .rna-arr { fill: none; stroke-width: 3; }
+        .rna-dot { fill: none; stroke-width: 3; stroke-dasharray: 0.5 8; stroke-linecap: round; }
+        .rna-lbl { text-anchor: middle; font-style: italic; font-weight: 400; }
+    </style>
+    <defs>
+        <marker id="rnaArrowOlive" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse">
+            <path d="M 0 2 L 8 5 L 0 8 z" fill="#4a7c10"/>
+        </marker>
+        <marker id="rnaArrowOrange" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse">
+            <path d="M 0 2 L 8 5 L 0 8 z" fill="#e8720c"/>
+        </marker>
+        <marker id="rnaArrowBlue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse">
+            <path d="M 0 2 L 8 5 L 0 8 z" fill="#1ba6ee"/>
+        </marker>
+        <marker id="rnaArrowRubine" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse">
+            <path d="M 0 2 L 8 5 L 0 8 z" fill="#d30869"/>
+        </marker>
+    </defs>
+
+    <!-- Score -->
+    <image href="../scores/mozart545_rna.png" x="39" y="101.5" width="882" height="161" preserveAspectRatio="xMidYMid meet"/>
+
+    <!-- Periwinkle attention window -->
+    <rect x="302" y="132" width="38" height="130" rx="6" ry="6" fill="#ccccff" fill-opacity="0.5"/>
+
+    <!-- Key brackets + C maj -->
+    <g class="rna-brk">
+        <path d="M 100 265 L 100 275 L 295 275 L 295 265" />
+        <path d="M 716 265 L 716 275 L 809 275 L 809 265" />
+        <path d="M 821 265 L 821 275 L 911 275 L 911 265" />
+    </g>
+    <path class="rna-arr" style="stroke: #4a7c10; marker-end: url(#rnaArrowOlive);" d="M 789 287 Q 815 313 845 291"/>
+    <text x="60" y="316" font-size="25" fill="#4a7c10">C maj</text>
+
+    <!-- Local key -->
+    <path class="rna-dot" style="stroke: #4a7c10; marker-end: url(#rnaArrowOlive);" d="M 124 376 C 100 348, 100 338, 96 324"/>
+    <text class="rna-lbl" x="120" y="400" font-size="23" fill="#4a7c10">Local key</text>
+
+    <!-- Degree: G7/D ~ V with curvy arrows from the D note -->
+    <path class="rna-arr" style="stroke: #e8720c; marker-end: url(#rnaArrowOrange);" d="M 314 240 C 292 228, 288 184, 310 160"/>
+    <path class="rna-arr" style="stroke: #e8720c; marker-end: url(#rnaArrowOrange);" d="M 330 250 C 335 250, 335 250, 343 243"/>
+    <path class="rna-arr" style="stroke: #e8720c; marker-end: url(#rnaArrowOrange);" d="M 325 260 C 346 288, 376 282, 390 248"/>
+    <text x="352" y="324" font-size="26" fill="#e8720c">G</text>
+    <path class="rna-dot" style="stroke: #e8720c; marker-end: url(#rnaArrowOrange);" d="M 410 376 C 438 350, 466 340, 504 321"/>
+    <text class="rna-lbl" x="400" y="400" font-size="23" fill="#e8720c">Degree</text>
+    <text x="468" y="324" font-size="26" fill="#e8720c">&#8764;</text>
+    <text x="508" y="324" font-size="26" fill="#e8720c">V</text>
+
+    <!-- Quality: blue 7 -->
+    <path class="rna-arr" style="stroke: #1ba6ee; marker-end: url(#rnaArrowBlue);" d="M 329 255 C 335 270, 355 270, 366 250"/>
+    <path class="rna-dot" style="stroke: #1ba6ee; marker-end: url(#rnaArrowBlue);" d="M 308 376 C 290 348, 332 290, 365 300"/>
+    <text x="368" y="324" font-size="26" fill="#1e88e5"><tspan baseline-shift="super" font-size="18">7</tspan></text>
+    <text class="rna-lbl" x="300" y="400" font-size="23" fill="#1ba6ee">Quality</text>
+
+    <!-- Inversion figured-bass possibilities -->
+    <text x="584" y="324" font-size="20" fill="#d30869"><tspan baseline-shift="super" font-size="13">7</tspan> or <tspan baseline-shift="super" font-size="13">6</tspan><tspan dx="-5" baseline-shift="sub" font-size="13">5</tspan> or <tspan baseline-shift="super" font-size="13">4</tspan><tspan dx="-5" baseline-shift="sub" font-size="13">3</tspan> or <tspan baseline-shift="super" font-size="13">4</tspan><tspan dx="-5" baseline-shift="sub" font-size="13">2</tspan></text>
+    <text class="rna-lbl" x="576" y="400" font-size="23" fill="#d30869">Inversion</text>
+
+    <!-- Bass /D loop + V with stacked 4/3 -->
+    <text x="372" y="324" font-size="26" fill="#d30869">/D</text>
+    <path class="rna-arr" style="stroke: #d30869; marker-start: url(#rnaArrowRubine);" d="M 320 260 C 320 276, 318 293, 306 295 C 294 296, 297 272, 309 252"/>
+    <g font-size="17" fill="#d30869"><text x="531" y="309">4</text><text x="531" y="327">3</text></g>
+    <path class="rna-dot" style="stroke: #d30869; marker-end: url(#rnaArrowRubine);" d="M 586 376 Q 560 346 544 328"/>
+</svg>
