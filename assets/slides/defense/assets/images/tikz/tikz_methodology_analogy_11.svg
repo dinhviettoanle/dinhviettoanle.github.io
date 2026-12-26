@@ -45,6 +45,6 @@
                     <image href="pgf_lrp_map_example-1.png" x="770" y="106" width="120" height="90" />
                     <text class="caption" x="230" y="278">⇒ Local key</text>
                     <text class="caption" x="730" y="278">⇒ Layer-wise Relevance Propagation map</text>
-                                        <text class="ellipse-text" x="460" y="363">Compare the <tspan font-weight="700" fill="#D2B48C">feature</tspan> against</text>
-                    <text class="ellipse-text" x="460" y="391">the <tspan font-weight="700" fill="#2E8B57">musical characteristic</tspan></text>
+                                        <text class="ellipse-text" x="460" y="373">Compare the <tspan font-weight="700" fill="#D2B48C">feature</tspan> against</text>
+                    <text class="ellipse-text" x="460" y="401">the <tspan font-weight="700" fill="#2E8B57">musical characteristic</tspan></text>
                 </svg>
