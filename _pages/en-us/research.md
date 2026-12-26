@@ -11,7 +11,7 @@ nav_order: 5
 
 **Modeling Symbolic Music with Natural Language Processing Approaches**
 
-See <a href='/phd-defense/'>PhD defense</a>
+See <a href="{{ '/phd-defense/' | relative_url }}">PhD defense</a>
 
 ### Paper reviews
 

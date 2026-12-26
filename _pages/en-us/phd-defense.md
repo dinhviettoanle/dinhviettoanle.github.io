@@ -12,11 +12,11 @@ _styles: .post-description {font-size:1.6rem;}
 &nbsp;<a href="https://www.youtube.com/live/GrlGc6u14T4"><abbr class="badge rounded" style="background-color:#FF0000"><i class="fa-brands fa-youtube"></i></abbr></a>
 
 **Slides**
-&nbsp;<a href="../assets/pdf/dinhviettoan_le_defense_slides.pdf"><abbr class="badge rounded" style="background-color:#e66453">PDF</abbr></a>
-&nbsp;<a href="../assets/slides/defense"><abbr class="badge rounded" style="background-color:#ebc934">Reveal.js</abbr></a>
+&nbsp;<a href="{{ '/assets/pdf/dinhviettoan_le_defense_slides.pdf' | relative_url }}"><abbr class="badge rounded" style="background-color:#e66453">PDF</abbr></a>
+&nbsp;<a href="{{ '/assets/slides/defense' | relative_url }}"><abbr class="badge rounded" style="background-color:#ebc934">Reveal.js</abbr></a>
 
 **Manuscript**
-&nbsp;<a href="../assets/pdf/dinhviettoan_le_thesis.pdf"><abbr class="badge rounded" style="background-color:#e66453">PDF</abbr></a>
+&nbsp;<a href="{{ '/assets/pdf/dinhviettoan_le_thesis.pdf' | relative_url }}"><abbr class="badge rounded" style="background-color:#e66453">PDF</abbr></a>
 
 **Abstract**<br>
 Music is often described as a language because of its similarities to natural language. These include their respective representations through symbolic music notation and textual form. Therefore, the field of Music Information Retrieval (MIR) has often borrowed several tools from the Natural Language Processing (NLP) field to adapt them to process symbolic music data. In particular, this phenomenon has been increasingly popular with the breakthrough of Transformer models in the NLP field.
@@ -34,7 +34,7 @@ Ultimately, this thesis defends that NLP methods first remains a toolbox from wh
 | [Ms. Cheng-Zhi Anna HUANG](https://czhuang.github.io/) | Massachusetts Institute of Technology | Reviewer |
 |_Examiners_|
 | [Ms. Chloé BRAUD](https://www.irit.fr/~Chloe.Braud/) | Institut de Recherche en Informatique de Toulouse | Examiner |
-| [M. Emmanouil BENETOS](https://webspace.eecs.qmul.ac.uk/emmanouil.benetos/) | Queen Mary University of London | Examiner |
+| [M. Emmanouil BENETOS](https://www.qmul.ac.uk/eecs/people/profiles/benetosemmanouil.html) | Queen Mary University of London | Examiner |
 | [M. Marius BILASCO](https://pro.univ-lille.fr/marius-bilasco) | Université de Lille | Examiner |
 | [M. Patrick BAS](https://pro.univ-lille.fr/patrick-bas) | Université de Lille | Examiner ; Jury President |
 | _Thesis advisors_ |
